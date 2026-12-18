@@ -10,7 +10,7 @@ photoCredit: "Billy Hathorn, CC BY-SA 3.0, via Wikimedia Commons"
 photoSource: "https://commons.wikimedia.org/wiki/File:Eastland_County%2C_TX%2C_Courthouse_Eastland%2C_TX_IMG_6422.JPG"
 licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 license: "CC BY-SA 3.0"
-audio: false
+audio: true
 ---
 
 **Honest Acres Group** · Brokered by Access Realty

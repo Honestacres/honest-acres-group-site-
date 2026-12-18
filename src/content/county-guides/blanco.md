@@ -10,7 +10,7 @@ photoCredit: "Nicolas Henderson, CC BY 2.0, via Wikimedia Commons"
 photoSource: "https://commons.wikimedia.org/wiki/File:Blanco_County_Courthouse,_Johnson_City,_Texas_(8699665467).jpg"
 licenseUrl: "https://creativecommons.org/licenses/by/2.0"
 license: "CC BY 2.0"
-audio: false
+audio: true
 ---
 
 **Honest Acres Group** · Brokered by Access Realty

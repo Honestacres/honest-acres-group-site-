@@ -10,7 +10,7 @@ photoCredit: "Aualliso, CC BY-SA 4.0, via Wikimedia Commons"
 photoSource: "https://commons.wikimedia.org/wiki/File:Mason_County_Courthouse_August_2020.jpg"
 licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 license: "CC BY-SA 4.0"
-audio: false
+audio: true
 ---
 
 **Honest Acres Group** · Brokered by Access Realty
