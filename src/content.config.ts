@@ -36,4 +36,25 @@ const listings = defineCollection({
   }),
 });
 
-export const collections = { blog, listings };
+const countyGuides = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/county-guides' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    county: z.string(),
+    seat: z.string(),
+    region: z.string(),
+    /** Path under public/ to the county-seat (courthouse) photo. */
+    photo: z.string(),
+    photoAlt: z.string(),
+    /** Short attribution line rendered under the photo. */
+    photoCredit: z.string(),
+    photoSource: z.string(),
+    licenseUrl: z.string(),
+    license: z.string(),
+    /** True when the county's 90-second rundown MP3 is in public/audio/. */
+    audio: z.boolean().default(false),
+  }),
+});
+
+export const collections = { blog, listings, countyGuides };
