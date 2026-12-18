@@ -1,0 +1,134 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const reports = await getCollection('countyGuides');
+  return reports.map((report) => ({
+    params: { slug: report.id },
+    props: { report },
+  }));
+}
+
+const { report } = Astro.props;
+const { Content } = await render(report);
+const d = report.data;
+---
+
+<BaseLayout title={d.title} description={d.description}>
+  <section class="section">
+    <div class="container">
+      <article class="post county-report">
+        <p class="meta">
+          <a href="/county-guides/">County Guides</a> · {d.region} region
+        </p>
+        <h1>{d.title}</h1>
+
+        <figure class="county-photo">
+          <img src={d.photo} alt={d.photoAlt} />
+          <figcaption>
+            Photo: <a href={d.photoSource} target="_blank" rel="noopener">{d.photoCredit}</a>
+            {' '}· <a href={d.licenseUrl} target="_blank" rel="noopener">{d.license}</a>
+          </figcaption>
+        </figure>
+
+        {d.audio && (
+          <div class="honest-chat">
+            <h2>The Honest Chat</h2>
+            <p>
+              <strong>Hear the short version</strong> — a spoken rundown of this
+              report's highlights, in about ninety seconds.
+            </p>
+            <audio
+              controls
+              preload="metadata"
+              src={`/audio/${report.id}-90-second-rundown.mp3`}
+            ></audio>
+          </div>
+        )}
+
+        <Content />
+
+        <p><a href="/county-guides/">← All county guides</a></p>
+      </article>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .county-report .meta {
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+
+  .county-photo {
+    margin: 0 0 1.5rem;
+  }
+  .county-photo img {
+    width: 100%;
+    max-height: 26rem;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+  }
+  .county-photo figcaption {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 0.4rem;
+  }
+
+  .honest-chat {
+    background: var(--green);
+    color: var(--cream);
+    border-top: 5px solid var(--gold);
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem 1.5rem;
+    margin: 0 0 2rem;
+  }
+  .honest-chat h2 {
+    color: #fff;
+    margin-top: 0;
+  }
+  .honest-chat audio {
+    width: 100%;
+  }
+
+  /* Rendered report (Markdown) content */
+  .county-report :global(table) {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.95rem;
+  }
+  .county-report :global(th),
+  .county-report :global(td) {
+    border: 1px solid #d8d0ba;
+    padding: 0.45rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  .county-report :global(thead th) {
+    background: var(--cream-dark);
+  }
+  .county-report :global(blockquote) {
+    margin: 1.25rem 0;
+    padding: 0.75rem 1.25rem;
+    background: var(--cream-dark);
+    border-left: 4px solid var(--gold);
+  }
+  .county-report :global(blockquote > :first-child) {
+    margin-top: 0;
+  }
+  .county-report :global(blockquote > :last-child) {
+    margin-bottom: 0;
+  }
+  .county-report :global(img) {
+    max-width: 100%;
+    height: auto;
+  }
+  .county-report :global(hr) {
+    border: none;
+    border-top: 1px solid #d8d0ba;
+    margin: 2rem 0;
+  }
+</style>

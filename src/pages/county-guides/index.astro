@@ -1,42 +1,58 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
 
-// Priority counties for guide pages. Each will get its own guide page over
-// time — add a page at src/pages/county-guides/<county>.astro and link it here.
-const crossTimbers = ['Comanche', 'Erath', 'Eastland', 'Brown', 'Hamilton', 'Mills', 'Coleman'];
-const northHillCountry = ['San Saba', 'Llano', 'Mason', 'McCulloch', 'Burnet', 'Blanco', 'Gillespie'];
+const reports = await getCollection('countyGuides');
+const regionOrder = ['Cross Timbers', 'North Hill Country', 'Brazos'];
+const byRegion = regionOrder.map((region) => ({
+  region,
+  reports: reports
+    .filter((r) => r.data.region === region)
+    .sort((a, b) => a.data.county.localeCompare(b.data.county)),
+}));
 ---
 
 <BaseLayout
   title="County Guides"
-  description="Texas land by county: local guides to farm, ranch, and recreational land, water, and recreation in the Cross Timbers and North Hill Country counties Honest Acres Group serves."
+  description="The Honest County Report for every county Honest Acres Group serves: Texas land, water, agriculture, wildlife, market snapshots, taxes, and minerals across the Cross Timbers, North Hill Country, and Brazos regions."
 >
   <section class="section">
     <div class="container">
       <h1>County guides</h1>
-      <p>
+      <p class="section-lede">
         Land is local — down to the county, the soil survey, and which side of
-        the creek you're on. We're building a plainspoken guide for every
-        county we serve: what the land does, where the water is, what it
-        costs, and what there is to do once you own it — including, through
+        the creek you're on. The <strong>Honest County Report</strong> is our
+        plainspoken guide for every county we serve: what the land does, where
+        the water is, what it costs, and what there is to do once you own it —
+        including, through
         <a href="/fairways-and-fences/">Fairways &amp; Fences</a>, the local golf.
       </p>
 
-      <div class="todo-note">
-        <strong>Coming soon:</strong> individual county guide pages are in
-        production. The counties below are our priority list — check back as
-        guides publish, or <a href="/contact/">ask us about a county today</a>.
-      </div>
+      {byRegion.map(({ region, reports: group }) => (
+        <>
+          <h2>{region} counties</h2>
+          <div class="cards">
+            {group.map((r) => (
+              <article class="card">
+                <h3>
+                  <a href={`/county-guides/${r.id}/`}>{r.data.county} County</a>
+                </h3>
+                <p>
+                  The full Honest County Report — land, water, agriculture,
+                  wildlife, market snapshot, taxes, and minerals for {r.data.county}
+                  {' '}County (county seat: {r.data.seat}).
+                </p>
+                <p><a href={`/county-guides/${r.id}/`}>Read the {r.data.county} County report →</a></p>
+              </article>
+            ))}
+          </div>
+        </>
+      ))}
 
-      <h2>Cross Timbers counties</h2>
-      <ul>
-        {crossTimbers.map((c) => <li>{c} County — guide coming soon</li>)}
-      </ul>
-
-      <h2>North Hill Country counties</h2>
-      <ul>
-        {northHillCountry.map((c) => <li>{c} County — guide coming soon</li>)}
-      </ul>
+      <p>
+        Looking at a county and want to talk it through?
+        <a href="/contact/">Ask us about a county today</a>.
+      </p>
     </div>
   </section>
 </BaseLayout>
