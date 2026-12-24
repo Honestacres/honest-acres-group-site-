@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — McCulloch County, Texas"
-description: "The Honest County Report for McCulloch County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in McCulloch County, TX — Honest County Report"
+description: "Land, ranches & recreational property in McCulloch County, Texas — prices per acre, water, ag valuation, wildlife, and what's for sale."
 county: "McCulloch"
 seat: "Brady"
 region: "North Hill Country"
@@ -275,7 +275,7 @@ Honest Acres Group is a new team, and our own McCulloch County listings are bein
 
 ## 12. Call to Action
 
-Thinking about McCulloch County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James E Hoffman Jr, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+Thinking about McCulloch County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James E Hoffman Jr, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 ---
 

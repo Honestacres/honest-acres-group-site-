@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — San Saba County, Texas"
-description: "The Honest County Report for San Saba County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in San Saba County, TX — Honest County Report"
+description: "Land, ranches & recreational property in San Saba County, Texas — prices per acre, water, ag valuation, wildlife, and what's for sale."
 county: "San Saba"
 seat: "San Saba"
 region: "North Hill Country"
@@ -268,7 +268,7 @@ Honest Acres Group is a new team, and our own San Saba County listings are being
 
 ## 12. Call to Action
 
-Thinking about San Saba County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James E Hoffman Jr, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+Thinking about San Saba County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James E Hoffman Jr, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 ---
 

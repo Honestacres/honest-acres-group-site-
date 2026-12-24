@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Burleson County, Texas"
-description: "The Honest County Report for Burleson County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Burleson County, TX — Honest County Report"
+description: "Land, ranches & recreational property in Burleson County, Texas — prices per acre, water, ag valuation, wildlife, and what's for sale."
 county: "Burleson"
 seat: "Caldwell"
 region: "Brazos"
@@ -285,7 +285,7 @@ Across the other lines, **Milam County** (the Vista Ridge well field's other hal
 
 ## 12. Call to Action
 
-Thinking about Burleson County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+Thinking about Burleson County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 ---
 

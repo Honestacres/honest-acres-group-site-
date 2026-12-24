@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Gillespie County, Texas"
-description: "The Honest County Report for Gillespie County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Gillespie County, TX — Honest County Report"
+description: "Land & ranches for sale in Gillespie County, TX — Fredericksburg & Hill Country property: prices, water, ag valuation, wildlife, listings."
 county: "Gillespie"
 seat: "Fredericksburg"
 region: "North Hill Country"
@@ -278,7 +278,7 @@ Honest Acres Group is a new team, and our own Gillespie County listings are bein
 
 ## 12. Call to Action
 
-Thinking about Gillespie County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+Thinking about Gillespie County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 ---
 

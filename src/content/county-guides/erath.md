@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Erath County, Texas"
-description: "The Honest County Report for Erath County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Erath County, TX — Honest County Report"
+description: "Ranches & land for sale in Erath County, TX — Stephenville country: prices per acre, water, ag valuation, wildlife, and what's on the market."
 county: "Erath"
 seat: "Stephenville"
 region: "Cross Timbers"
@@ -262,7 +262,7 @@ Erath County's energy story has three chapters, and a buyer will meet all three.
 
 ---
 
-## 11. Listings + Neighbor Counties
+## 11. Land for Sale in Erath County + Neighboring Counties
 
 Honest Acres Group doesn't publish other brokers' listings in its reports — a report is education, not a listing flyer. Instead, here's how to shop this county with us:
 
@@ -282,7 +282,7 @@ Also bordering Erath: Palo Pinto and Hood counties to the north, Somervell to th
 
 Thinking about Erath County land — buying, selling, or just trying to figure out what a tract is really worth in the premium county of the Cross Timbers? Start with a conversation.
 
-**James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+**James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 Buyers: ask for the Erath County First-Call List. Sellers: ask what honest pricing and honest marketing would look like for your place. Either way — honest land, honest advice.
 

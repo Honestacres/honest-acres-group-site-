@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Burnet County, Texas"
-description: "The Honest County Report for Burnet County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Burnet County, TX — Honest County Report"
+description: "Land, ranches & recreational property in Burnet County, Texas — prices per acre, water, ag valuation, wildlife, and what's for sale."
 county: "Burnet"
 seat: "Burnet"
 region: "North Hill Country"
@@ -275,7 +275,7 @@ Honest Acres Group is a new team, and our own Burnet County listings are being p
 
 ## 12. Call to Action
 
-Thinking about Burnet County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+Thinking about Burnet County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 ---
 

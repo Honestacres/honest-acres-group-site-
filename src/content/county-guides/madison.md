@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Madison County, Texas"
-description: "The Honest County Report for Madison County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Madison County, TX — Honest County Report"
+description: "Land, ranches & recreational property in Madison County, Texas — prices per acre, water, ag valuation, wildlife, and what's for sale."
 county: "Madison"
 seat: "Madisonville"
 region: "Brazos"
@@ -273,7 +273,7 @@ Honest Acres Group is a new team, and our own Madison County listings are being 
 
 ## 12. Call to Action
 
-Thinking about Madison County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+Thinking about Madison County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 ---
 

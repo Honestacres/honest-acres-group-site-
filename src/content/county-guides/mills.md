@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Mills County, Texas"
-description: "The Honest County Report for Mills County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Mills County, TX — Honest County Report"
+description: "Land, ranches & recreational property in Mills County, Texas — prices per acre, water, ag valuation, wildlife, and what's for sale."
 county: "Mills"
 seat: "Goldthwaite"
 region: "Cross Timbers"
@@ -270,7 +270,7 @@ Honest Acres Group is a new team, and our own Mills County listings are being pr
 
 ## 12. Call to Action
 
-Thinking about Mills County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James E Hoffman Jr, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+Thinking about Mills County land — buying, selling, or just trying to figure out what a place is worth? Start with an honest conversation. **James E Hoffman Jr, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 ---
 

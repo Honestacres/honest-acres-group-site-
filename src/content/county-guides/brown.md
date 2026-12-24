@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Brown County, Texas"
-description: "The Honest County Report for Brown County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Brown County, TX — Honest County Report"
+description: "Land, ranches & recreational property in Brown County, Texas — prices per acre, water, ag valuation, wildlife, and what's for sale."
 county: "Brown"
 seat: "Brownwood"
 region: "Cross Timbers"
@@ -360,7 +360,7 @@ Two things stand out. First, the county's *total* rate — $0.51609 for tax year
 
 ---
 
-## Section 11 — Listings + Neighbor Counties
+## Section 11 — Land for Sale in Brown County + Neighboring Counties
 
 **How land is offered in Brown County.** In keeping with this series' rules, this report describes the market generically and shows **no other brokerage's listings, listing photos, or asking details for specific properties** — those belong to their listing brokers, and a specific property's price and availability change too fast for a report like this to carry honestly. The live picture, as Section 7 documents, is a three-layer market: lake and in-town lots (the listing-count majority), small acreage near Brownwood and Early, and working ranch tracts of 100 acres and up. A buyer entering the market should decide which of the three they are actually shopping — the search, the financing, and the per-acre math are different in each.
 
@@ -399,7 +399,7 @@ Brown County rewards a buyer who reads the ground — the soil, the water, the t
 - **What the land needs to do (cattle / hunting / homesite / lake / investment):** _______________
 - **Anything else:** _______________
 
-**Direct:** James E Hoffman Jr · (512) 796-2812 · james@honestacresgroup.com · honestacresgroup.com
+**Direct:** James E Hoffman Jr · (325) 221-5645 · james@honestacresgroup.com · honestacresgroup.com
 
 *At the first substantive contact about a specific property, buyers and sellers receive the Texas Real Estate Commission's Information About Brokerage Services (IABS) notice — it is also linked in the footer of this page, alongside the TREC Consumer Protection Notice.*
 
