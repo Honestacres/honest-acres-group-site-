@@ -31,7 +31,27 @@ const canonical = new URL(Astro.url.pathname, SITE.url).toString();
     <meta property="og:title" content={`${title} | ${SITE.name}`} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://honestacresgroup.com/images/hero-ranch-land.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://honestacresgroup.com/images/hero-ranch-land.webp" />
+
+    {/* Structured data — RealEstateAgent (SEO audit fix B5) */}
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'RealEstateAgent',
+      name: 'Honest Acres Group',
+      url: 'https://honestacresgroup.com/',
+      telephone: '+1-325-221-5645',
+      email: 'james@honestacresgroup.com',
+      founder: { '@type': 'Person', name: 'James Hoffman', jobTitle: 'REALTOR®' },
+      parentOrganization: { '@type': 'RealEstateAgent', name: 'Access Realty LLC' },
+      areaServed: ['Cross Timbers, Texas', 'North Hill Country, Texas', 'Brazos Region, Texas'],
+      sameAs: [
+        'https://www.instagram.com/honestacresgroup',
+        'https://www.facebook.com/HonestAcresGroup',
+      ],
+    })} />
+    <slot name="head" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
