@@ -326,13 +326,12 @@ def process_master(slug):
         photo_alt = ("The Mason County Courthouse in Mason, Texas — the historic 1910 "
                      "courthouse, photographed in August 2020 before the 2021 fire")
     description = (
-        f"The Honest County Report for {name} County, Texas — the land, water, "
-        "agriculture, wildlife, market snapshot, taxes, and minerals, from "
-        "Honest Acres Group, brokered by Access Realty LLC."
+        f"Land, ranches & recreational property in {name} County, Texas — "
+        "prices per acre, water, ag valuation, wildlife, and what's for sale."
     )
     fm = (
         "---\n"
-        f'title: "Honest County Report — {name} County, Texas"\n'
+        f'title: "Land for Sale in {name} County, TX — Honest County Report"\n'
         f'description: "{description}"\n'
         f'county: "{name}"\n'
         f'seat: "{seat}"\n'
