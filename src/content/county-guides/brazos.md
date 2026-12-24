@@ -1,6 +1,6 @@
 ---
-title: "Honest County Report — Brazos County, Texas"
-description: "The Honest County Report for Brazos County, Texas — the land, water, agriculture, wildlife, market snapshot, taxes, and minerals, from Honest Acres Group, brokered by Access Realty LLC."
+title: "Land for Sale in Brazos County, TX — Honest County Report"
+description: "Land & ranches for sale in Brazos County, TX — College Station area: prices per acre, water, ag valuation, wildlife, and what's on the market."
 county: "Brazos"
 seat: "Bryan"
 region: "Brazos"
@@ -247,7 +247,7 @@ Buying land out here isn't just about the dirt — and in this county, it isn't 
 
 ---
 
-## 11. Listings + Neighbor Counties
+## 11. Land for Sale in Brazos County + Neighboring Counties
 
 **Listings:** Current farm, ranch, and land listings in Brazos County run through the **BCS Regional MLS** — the multiple listing service headquartered right here in Bryan–College Station — and the national land platforms. This report doesn't reproduce other brokers' listings, prices, or photos; current availability changes weekly, and the honest way to shop this county is with live MLS access and someone watching the rural listings (not just the homesite noise) as they post.
 
@@ -270,7 +270,7 @@ Each of those counties gets its own Honest County Report in this series, in the 
 
 Thinking about buying farm, ranch, or recreational land in Brazos County — or anywhere in the Brazos Region? The buyers who do best here are the ones who can tell the two markets apart: the ranch being sold as a ranch, and the homesite being sold as a dream. That's the whole job of a buyer's agent in a growth county, and it's the job Honest Acres Group does in this region.
 
-**James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (512) 796-2812 · james@honestacresgroup.com**
+**James Hoffman, REALTOR® · Honest Acres Group, brokered by Access Realty · (325) 221-5645 · james@honestacresgroup.com**
 
 *Brokered by Access Realty — Cassidy Spilker, Broker, Lic. #0681230, 5755 Rufe Snow Drive, Ste 120, North Richland Hills, TX 76180. Information About Brokerage Services and the TREC Consumer Protection Notice are linked on honestacresgroup.com.*
 
