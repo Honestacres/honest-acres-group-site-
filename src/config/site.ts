@@ -43,10 +43,12 @@ export const SITE = {
     isRealtor: true,
 
     /**
-     * James's phone — provided 2026-11-13 as a TEMPORARY number.
-     * Update here when he gives a permanent one; it updates site-wide.
+     * Business phone — the Land.com forwarding number, (325) 221-5645.
+     * Set 2026-12-24 (SEO audit fix B1): the previous value was James's
+     * personal cell, which must never be published. This number matches
+     * the Google Business Profile, Bing Places, Land.com, and Facebook.
      */
-    phone: '(512) 796-2812',
+    phone: '(325) 221-5645',
     showPhonePlaceholder: false,
   },
 
@@ -58,7 +60,7 @@ export const SITE = {
   brokerage: {
     footerLine:
       'Brokered by Access Realty LLC — Cassidy Spilker, Broker, Lic. #0681230, 5755 Rufe Snow Drive, Ste 120, North Richland Hills, TX 76180',
-    name: 'Access Realty',
+    name: 'Access Realty LLC',
     brokerName: 'Cassidy Spilker',
     brokerLicense: '0681230',
   },
@@ -75,10 +77,11 @@ export const SITE = {
    * CPN: links to the official TREC PDF (CN 1-5) — no completion needed.
    *
    * IABS — COMPLETED 2026-11-15: the link below points to the completed
-   * IABS 1-2 hosted at `public/legal/iabs.pdf` — Access Realty (firm
-   * license #9006219) / Cassidy Spilker (#0681230) / James Hoffman
-   * (#859747) contact information, completed in ZipForms and mirroring
-   * Access Realty's own published IABS. (Buyer/Tenant version; the
+   * IABS 1-2 hosted at `public/legal/iabs.pdf` — Access Realty LLC (firm
+   * license #9016418-BB, per Cassidy Spilker's direction 2026-11-16,
+   * replacing the #9006219 from the firm's older published IABS) /
+   * Cassidy Spilker (#0681230) / James Hoffman (#859747) contact
+   * information, completed in ZipForms. (Buyer/Tenant version; the
    * Seller/Landlord twin carries the identical contact block.)
    */
   legal: {
@@ -101,14 +104,14 @@ export const SITE = {
   fairHousing: {
     slogan: 'Equal Housing Opportunity',
     statement:
-      'Honest Acres Group and Access Realty are pledged to the letter and spirit of U.S. policy for the achievement of equal housing opportunity. We encourage and support an affirmative advertising and marketing program in which there are no barriers to obtaining housing because of race, color, religion, sex, handicap, familial status, or national origin.',
+      'Honest Acres Group and Access Realty LLC are pledged to the letter and spirit of U.S. policy for the achievement of equal housing opportunity. We encourage and support an affirmative advertising and marketing program in which there are no barriers to obtaining housing because of race, color, religion, sex, handicap, familial status, or national origin.',
   },
 
   /** Social / channel URLs — fill in as accounts are created. */
   social: {
-    // TODO: add URLs once the business accounts exist.
-    instagram: '', // e.g. 'https://www.instagram.com/honestacresgroup'
-    facebook: '', // e.g. 'https://www.facebook.com/honestacresgroup'
+    // Instagram and Facebook launched 2026-12-22 (SEO audit fix B6).
+    instagram: 'https://www.instagram.com/honestacresgroup',
+    facebook: 'https://www.facebook.com/HonestAcresGroup',
     youtube: '', // e.g. 'https://www.youtube.com/@honestacresgroup'
   },
 
